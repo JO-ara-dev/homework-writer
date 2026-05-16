@@ -1,0 +1,22 @@
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor files
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.bak
+
+# Logs (keep structure, ignore content)
+logs/*.md
+!logs/.gitkeep
+
+# Test projects (user data)
+# These are created by the skill and should not be committed
